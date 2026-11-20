@@ -1,5 +1,4 @@
-import { promises as fs } from "node:fs";
-import path from "node:path";
+import blogIndex from "@/data-drive/blog-posts/_index.json";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -44,18 +43,16 @@ const CATEGORY_LABELS: Record<string, string> = {
   uncategorized: "ทั่วไป",
 };
 
+// bundle JSON เข้า build (Cloudflare Workers ไม่มี filesystem ตอน runtime)
 async function getIndex(): Promise<IndexEntry[]> {
-  const raw = await fs.readFile(path.join(process.cwd(), "data-drive/blog-posts/_index.json"), "utf8");
-  return JSON.parse(raw);
+  return blogIndex as IndexEntry[];
 }
 
 async function getArticle(slug: string): Promise<Article | null> {
   try {
-    const raw = await fs.readFile(
-      path.join(process.cwd(), "data-drive/blog-posts", `${slug}.json`),
-      "utf8"
-    );
-    return JSON.parse(raw);
+    if (!blogIndex.some((p) => p.slug === slug)) return null;
+    const mod = await import(`../../../data-drive/blog-posts/${slug}.json`);
+    return mod.default as Article;
   } catch {
     return null;
   }
@@ -69,13 +66,11 @@ function formatThaiDate(iso: string) {
   });
 }
 
+// ทุกบทความถูก prerender ตอน build — slug อื่นให้ 404 (บน Cloudflare Workers ไม่มี fs ตอน runtime)
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
-  const raw = await fs.readFile(
-    path.join(process.cwd(), "data-drive/blog-posts/_index.json"),
-    "utf8"
-  );
-  const index: IndexEntry[] = JSON.parse(raw);
-  return index.map((p) => ({ slug: p.slug }));
+  return (blogIndex as IndexEntry[]).map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({

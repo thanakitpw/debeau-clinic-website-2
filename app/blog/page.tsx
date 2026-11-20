@@ -1,5 +1,4 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
+import blogIndex from "@/data-drive/blog-posts/_index.json";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -58,8 +57,7 @@ export default async function BlogPage({
 }) {
   const { category, page: pageParam } = await searchParams;
 
-  const raw = readFileSync(join(process.cwd(), "data-drive/blog-posts/_index.json"), "utf8");
-  const allPosts: IndexEntry[] = JSON.parse(raw);
+  const allPosts = blogIndex as IndexEntry[];
 
   const sorted = [...allPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 

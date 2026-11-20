@@ -1,5 +1,4 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
+import blogIndex from "@/data-drive/blog-posts/_index.json";
 import { MetadataRoute } from "next";
 
 type IndexEntry = {
@@ -40,19 +39,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route.priority,
   }));
 
-  let blogEntries: MetadataRoute.Sitemap = [];
-  try {
-    const raw = readFileSync(join(process.cwd(), "data-drive/blog-posts/_index.json"), "utf8");
-    const posts: IndexEntry[] = JSON.parse(raw);
-    blogEntries = posts.map((post) => ({
-      url: `${baseUrl}/blog/${post.slug}`,
-      lastModified: new Date(post.modified ?? post.date),
-      changeFrequency: "monthly",
-      priority: 0.6,
-    }));
-  } catch {
-    // silently skip if data not available at build time
-  }
+  const posts = blogIndex as IndexEntry[];
+  const blogEntries: MetadataRoute.Sitemap = posts.map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: new Date(post.modified ?? post.date),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  }));
 
   return [...staticEntries, ...blogEntries];
 }

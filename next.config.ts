@@ -29,3 +29,7 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+// ให้ `next dev` เข้าถึง Cloudflare bindings ได้
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
+initOpenNextCloudflareForDev();

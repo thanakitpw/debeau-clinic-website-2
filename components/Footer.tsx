@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { isHiddenPage } from "@/lib/hidden-pages";
 
 const footerLinks = [
   {
@@ -74,7 +75,7 @@ export default function Footer() {
               {col.title}
             </h4>
             <ul className="flex flex-col gap-3">
-              {col.links.map((link) => (
+              {col.links.filter((link) => !isHiddenPage(link.href)).map((link) => (
                 <li key={link.label}>
                   <Link
                     href={link.href}

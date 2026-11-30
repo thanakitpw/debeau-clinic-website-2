@@ -2,6 +2,7 @@
 
 import { type ReactNode } from "react";
 import Image from "next/image";
+import { isHiddenPage } from "@/lib/hidden-pages";
 import { ArrowRight, Syringe, Sparkles, Radio, Zap, FlaskConical, Gem, Layers, Droplets, Pipette, Dna, Scale, Pill } from "lucide-react";
 import { ScrollReveal } from "./MotionWrapper";
 import { StaggerContainer, StaggerItem } from "./StaggerContainer";
@@ -147,7 +148,7 @@ export default function Services() {
           className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-[#e8e7e5]"
           staggerDelay={0.1}
         >
-          {services.map((service) => (
+          {services.filter((service) => !isHiddenPage(service.href)).map((service) => (
             <StaggerItem key={service.id}>
               <a
                 href={service.href}

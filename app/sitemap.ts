@@ -1,5 +1,6 @@
 import blogIndex from "@/data-drive/blog-posts/_index.json";
 import { MetadataRoute } from "next";
+import { isHiddenPage } from "@/lib/hidden-pages";
 
 type IndexEntry = {
   slug: string;
@@ -32,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog", changeFrequency: "daily", priority: 0.7 },
   ];
 
-  const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
+  const staticEntries: MetadataRoute.Sitemap = staticRoutes.filter((route) => !isHiddenPage(route.path)).map((route) => ({
     url: `${baseUrl}${route.path}`,
     lastModified: new Date(),
     changeFrequency: route.changeFrequency,

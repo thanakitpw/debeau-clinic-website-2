@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { isHiddenPage } from "@/lib/hidden-pages";
 import { Menu, X, Phone, ChevronDown } from "lucide-react";
 
 type ServiceLink = {
@@ -121,7 +122,7 @@ export default function Navbar() {
                 >
                   <div className="bg-white shadow-2xl overflow-hidden py-2 border border-[#e8e7e5]">
                     <div className="absolute top-2 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#c38789] to-transparent" />
-                    {services.map((s, i) => (
+                    {services.filter((s) => !isHiddenPage(s.href)).map((s, i) => (
                       <div key={s.href}>
                         <Link
                           href={s.href}
@@ -264,7 +265,7 @@ export default function Navbar() {
                   }`}
                 >
                   <div className="pl-4 flex flex-col gap-0 py-2 border-l-2 border-[#c38789]/20 ml-2">
-                    {services.map((s) => (
+                    {services.filter((s) => !isHiddenPage(s.href)).map((s) => (
                       <div key={s.href}>
                         <Link
                           href={s.href}

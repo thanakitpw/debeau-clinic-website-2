@@ -94,12 +94,14 @@ export default function AboutPage() {
           </div>
           {/* Doctor photo + Stats */}
           <div className="flex flex-col gap-4">
-            <div className="relative w-full overflow-hidden" style={{ minHeight: "320px" }}>
+            <div className="relative w-full overflow-hidden">
               <Image
-                src="/images/doctor-portrait.jpg"
+                src="/images/dr-beau-about.jpg"
                 alt="หมอโบ พญ.ปาริฉัตร ตัณชวนิชย์"
-                fill
-                className="object-cover"
+                width={1200}
+                height={1800}
+                priority
+                className="w-full h-auto"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>

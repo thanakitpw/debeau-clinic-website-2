@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { isHiddenPage } from "@/lib/hidden-pages";
 import { type ReactNode } from "react";
 import { ArrowRight, CheckCircle, ChevronRight, Star } from "lucide-react";
 import SectionImage from "@/components/SectionImage";
@@ -34,6 +35,8 @@ export interface ServicePageProps {
   areas?: ServiceArea[];
   /** หัวข้อสำหรับ areas section (ค่าเริ่มต้น: "ฉีดบริเวณไหนได้บ้าง?") */
   areasTitle?: string;
+  /** ป้ายเล็กเหนือหัวข้อ areas (ค่าเริ่มต้น: "บริเวณที่รักษาได้") */
+  areasLabel?: string;
   suitableFor?: string[];
   sections?: ServiceSection[];
   ctaText?: string;
@@ -68,10 +71,11 @@ export default function ServicePageLayout({
   features,
   areas,
   areasTitle = "ฉีดบริเวณไหนได้บ้าง?",
+  areasLabel = "บริเวณที่รักษาได้",
   suitableFor,
   sections,
   ctaText = "ปรึกษาหมอโบฟรี",
-  relatedServices,
+  relatedServices: allRelatedServices,
   videos,
   galleryImages,
   galleryTitle = "ผลลัพธ์จากลูกค้าจริง",
@@ -83,6 +87,7 @@ export default function ServicePageLayout({
   heroImageAlt = "De Beau Clinic treatment",
   heroImageAspect = "banner",
 }: ServicePageProps) {
+  const relatedServices = allRelatedServices?.filter((s) => !isHiddenPage(s.href));
   return (
     <div style={{ backgroundColor: "#e8e7e5" }}>
       {/* ── Hero ── */}
@@ -327,7 +332,7 @@ export default function ServicePageLayout({
             {areas && (
               <>
                 <div className="text-center mb-12">
-                  <p className="section-label">บริเวณที่รักษาได้</p>
+                  <p className="section-label">{areasLabel}</p>
                   <h2 className="section-heading mt-2">
                     {areasTitle}
                   </h2>
@@ -419,7 +424,7 @@ export default function ServicePageLayout({
                     {s.title}
                   </h3>
                   <p
-                    className="text-[16px] lg:text-[17px] leading-relaxed font-light"
+                    className="text-[16px] lg:text-[17px] leading-relaxed font-light whitespace-pre-line"
                     style={{ color: "#4a3a2f" }}
                   >
                     {s.content}

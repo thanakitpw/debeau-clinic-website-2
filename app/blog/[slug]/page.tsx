@@ -83,7 +83,7 @@ export async function generateMetadata({
   if (!article) return {};
   const description = article.yoastDescription || article.excerpt || "";
   return {
-    title: `${article.title} | DE BEAU CLINIC`,
+    title: article.title,
     description,
     openGraph: article.featuredImage
       ? { images: [{ url: article.featuredImage }] }

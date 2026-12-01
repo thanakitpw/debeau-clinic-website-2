@@ -7,7 +7,7 @@ import ServicePageLayout from "@/components/ServicePageLayout";
 
 // Metadata ตรงกับเนื้อหาเว็บเดิม
 export const metadata: Metadata = {
-  title: "เลเซอร์ยกกระชับหน้า Ulthera (MFU-V) | DE BEAU CLINIC",
+  title: "เลเซอร์ยกกระชับหน้า Ulthera (MFU-V)",
   description:
     "Ulthera ยกกระชับหน้าด้วย Micro Focused Ultrasound Visualization (MFU-V) ส่งคลื่นเสียงความถี่สูงลงชั้น SMAS ลึก 3–4.5 มม. ไม่ต้องผ่าตัด ไม่ต้องพักฟื้น กระตุ้นคอลลาเจน เห็นผล 2–3 เดือน อยู่นานถึง 1 ปี ได้รับการรับรอง US FDA โดยหมอโบ เดอโบคลินิก",
 };

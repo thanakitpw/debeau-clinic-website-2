@@ -7,7 +7,7 @@ import ServicePageLayout from "@/components/ServicePageLayout";
 
 // Metadata ตรงจากเว็บเดิม debeauclinic.com/facial-treatments/
 export const metadata: Metadata = {
-  title: "Facial treatments การบำรุงผิวหน้าให้กระจ่างใสขั้นสุดลึกจนถึงชั้นผิว | DE BEAU CLINIC",
+  title: "Facial treatments การบำรุงผิวหน้าให้กระจ่างใสขั้นสุดลึกจนถึงชั้นผิว",
   description:
     "เทคนิค Facial treatments คือ การบำรุงผิวหน้าให้กระจ่างใสขั้นสุดลึกจนถึงชั้นผิว ที่จะช่วยให้ผิวหน้าของคุณให้ดูสวย กระจ่างใส และชุ่มชื้นแบบเห็นผลอย่างรวดเร็ว",
   openGraph: {

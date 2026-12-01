@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 import FloatingLine from "@/components/FloatingLine";
 
 export const metadata: Metadata = {
-  title: "โปรเซตผิวดารา | DE BEAU CLINIC",
+  title: "โปรเซตผิวดารา",
   description:
     "โปรเซตผิวดารา Program Supreme Skin 4 ระดับจาก De Beau Clinic เริ่มต้น 19,900 บ. สอบถามรายละเอียดผ่าน LINE @debeauclinic",
 };

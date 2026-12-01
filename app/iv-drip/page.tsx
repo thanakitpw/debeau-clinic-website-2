@@ -6,7 +6,7 @@ import FloatingLine from "@/components/FloatingLine";
 import ServicePageLayout from "@/components/ServicePageLayout";
 
 export const metadata: Metadata = {
-  title: "IV Drip Vitamin — สูตรผิวใส บำรุงลึก เสริมภูมิคุ้มกัน | DE BEAU CLINIC",
+  title: "IV Drip Vitamin — สูตรผิวใส บำรุงลึก เสริมภูมิคุ้มกัน",
   description:
     "IV Drip Vitamin ที่เดอโบคลินิก สูตร Premium Aura Bright, Immune Booster, Ultimate และ De Beau Signature ให้วิตามินเข้าสู่กระแสเลือดโดยตรง ดูดซึมเกือบ 100%",
 };

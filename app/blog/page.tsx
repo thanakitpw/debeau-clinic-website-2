@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 import FloatingLine from "@/components/FloatingLine";
 
 export const metadata: Metadata = {
-  title: "บทความ | DE BEAU CLINIC",
+  title: "บทความ",
   description: "ความรู้ด้านความงามจากแพทย์ผู้เชี่ยวชาญ ฟิลเลอร์ โบท็อกซ์ Sculptra และการดูแลผิว",
 };
 

@@ -14,7 +14,7 @@ import ServicePageLayout from "@/components/ServicePageLayout";
 
 // Metadata ตรงตามเว็บเดิม debeauclinic.com/filler/filler-dissolving-injections/
 export const metadata: Metadata = {
-  title: "ฉีดสลายฟิลเลอร์ แก้ปัญหาฟิลเลอร์เป็นก้อน | DE BEAU CLINIC",
+  title: "ฉีดสลายฟิลเลอร์ แก้ปัญหาฟิลเลอร์เป็นก้อน",
   description:
     "ฉีดฟิลเลอร์แล้วเป็นก้อน แก้ไขได้! ด้วยการฉีดสลายฟิลเลอร์ สลายตัวใน 3-5 วัน ดูแลโดยแพทย์ผู้เชี่ยวชาญที่มีประสบการณ์กว่า 16 ปี เดอโบคลินิก โทร 097-426-6956",
   keywords: [

@@ -7,7 +7,7 @@ import ServicePageLayout from "@/components/ServicePageLayout";
 
 // Metadata ตรงกับเว็บเดิม debeauclinic.com/laser/
 export const metadata: Metadata = {
-  title: "เลเซอร์หน้าใส ฝ้ากระ Picosure & Helios Q-Switch ND YAG | DE BEAU CLINIC",
+  title: "เลเซอร์หน้าใส ฝ้ากระ Picosure & Helios Q-Switch ND YAG",
   description:
     "รักษาฝ้า กระ จุดด่างดำ รอยสิว หลุมสิว กำจัดขน ด้วย Fractional Q-Switch ND YAG/Helios, Fraxel และ Lumenis ONE เทคโนโลยีเลเซอร์ระดับสากล ผ่าน US FDA โดยแพทย์เฉพาะทางผิวหนังประสบการณ์กว่า 16 ปี ที่เดอโบคลินิก",
 };

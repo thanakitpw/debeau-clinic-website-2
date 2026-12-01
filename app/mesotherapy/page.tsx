@@ -7,7 +7,7 @@ import ServicePageLayout from "@/components/ServicePageLayout";
 
 // Metadata จากเว็บเดิม debeauclinic.com/mesotherapy/
 export const metadata: Metadata = {
-  title: "เมโสเทอราปี (Mesotherapy) คืออะไร | DE BEAU CLINIC",
+  title: "เมโสเทอราปี (Mesotherapy) คืออะไร",
   description:
     "MesoTherapy คือ การฉีดวิตามินบำบัดเฉพาะจุด เพื่อผิวขาวใส แก้ปัญหาฝ้า กระ รักษาสิว สลายไขมัน โดยหมอโบ เดอโบคลินิก",
 };

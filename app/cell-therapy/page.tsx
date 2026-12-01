@@ -7,11 +7,14 @@ import FloatingLine from "@/components/FloatingLine";
 import ServicePageLayout from "@/components/ServicePageLayout";
 import { isHiddenPage } from "@/lib/hidden-pages";
 
-export const metadata: Metadata = {
-  title: "Hair Cel — โปรแกรมฟื้นฟูรากผมและหนังศีรษะ ดูแลผมร่วง ผมบาง | DE BEAU CLINIC",
-  description:
-    "โปรแกรม Hair Cel ที่เดอโบคลินิก ฟื้นฟูรากผมและหนังศีรษะอย่างเป็นระบบ ตรวจวิเคราะห์ด้วย FotoFinder ผสาน 4 เทคโนโลยีในโปรแกรมเดียว วางแผนเฉพาะบุคคลโดยแพทย์",
-};
+// ตอนซ่อนหน้า ไม่ส่ง title/description ออกไปกับหน้า 404 ด้วย
+export const metadata: Metadata = isHiddenPage("/cell-therapy")
+  ? {}
+  : {
+      title: "Hair Cel — โปรแกรมฟื้นฟูรากผมและหนังศีรษะ ดูแลผมร่วง ผมบาง",
+      description:
+        "โปรแกรม Hair Cel ที่เดอโบคลินิก ฟื้นฟูรากผมและหนังศีรษะอย่างเป็นระบบ ตรวจวิเคราะห์ด้วย FotoFinder ผสาน 4 เทคโนโลยีในโปรแกรมเดียว วางแผนเฉพาะบุคคลโดยแพทย์",
+    };
 
 export default function CellTherapyPage() {
   if (isHiddenPage("/cell-therapy")) notFound();

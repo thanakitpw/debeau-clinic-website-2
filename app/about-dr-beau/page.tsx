@@ -8,7 +8,7 @@ import FloatingLine from "@/components/FloatingLine";
 import ClinicMap from "@/components/ClinicMap";
 
 export const metadata: Metadata = {
-  title: "เกี่ยวกับหมอโบ พญ.ปาริฉัตร ตัณชวนิชย์ | DE BEAU CLINIC",
+  title: "เกี่ยวกับหมอโบ พญ.ปาริฉัตร ตัณชวนิชย์",
   description:
     "Dr.Beau Profile — พญ. ปาริฉัตร ตัณชวนิชย์ ผู้เชี่ยวชาญด้านการปรับรูปหน้า ฉีดฟิลเลอร์ โบท็อก เลเซอร์ ประสบการณ์กว่า 20 ปี จบจากรามาธิบดี + Boston University",
 };

@@ -7,7 +7,7 @@ import ServicePageLayout from "@/components/ServicePageLayout";
 
 // Metadata ตรงตามเว็บเดิม debeauclinic.com/filler/
 export const metadata: Metadata = {
-  title: "ฉีดฟิลเลอร์ เพื่อหน้าอิ่มฟู เติมเต็มทุกริ้วรอย | DE BEAU CLINIC",
+  title: "ฉีดฟิลเลอร์ เพื่อหน้าอิ่มฟู เติมเต็มทุกริ้วรอย",
   description:
     "ฉีดฟิลเลอร์ (Filler) เพื่อผิวสวยใส ผิวหน้าชำวาว กับหมอโบ เดอโบคลินิก แพทย์ผู้เชี่ยวชาญด้านการฉีดฟิลเลอร์แก้ปัญหาใต้ตาและปรับรูปหน้า ประสบการณ์มากกว่า 16 ปี",
   keywords: [

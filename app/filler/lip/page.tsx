@@ -7,7 +7,7 @@ import ServicePageLayout from "@/components/ServicePageLayout";
 
 // Metadata ตรงตามเว็บเดิม debeauclinic.com/filler/fillers-lip/
 export const metadata: Metadata = {
-  title: "เติมเสน่ห์ให้ริมฝีปากด้วยการฉีดฟิลเลอร์ปาก | DE BEAU CLINIC",
+  title: "เติมเสน่ห์ให้ริมฝีปากด้วยการฉีดฟิลเลอร์ปาก",
   description:
     "ปากสวยอวบอิ่มและชุ่มชื้น เสกได้แบบไม่ต้องผ่าตัดด้วยฟิลเลอร์ปาก เห็นผลลัพธ์ปากสวยทันทีปลอดภัยไม่ต้องพักฟื้น โดยหมอโบ เดอโบคลินิก ประสบการณ์มากกว่า 16 ปี",
   keywords: [

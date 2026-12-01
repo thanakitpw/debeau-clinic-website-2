@@ -6,7 +6,7 @@ import FloatingLine from "@/components/FloatingLine";
 import ServicePageLayout from "@/components/ServicePageLayout";
 
 export const metadata: Metadata = {
-  title: "ฉีดโบท็อกลดริ้วรอย เคล็ดลับความสวยที่ไม่ต้องผ่าตัดให้เจ็บ | DE BEAU CLINIC",
+  title: "ฉีดโบท็อกลดริ้วรอย เคล็ดลับความสวยที่ไม่ต้องผ่าตัดให้เจ็บ",
   description:
     "ใครที่กำลังมองหาเคล็ดลับการลดริ้วรอยด้วยวิธีง่าย ๆ ไม่เจ็บตัว ไม่ต้องพักฟื้น ฉีดโบท็อกลดริ้วรอย ปรับรูปหน้า ลดกราม โดยหมอโบ เดอโบคลินิก ประสบการณ์กว่า 15 ปี",
 };

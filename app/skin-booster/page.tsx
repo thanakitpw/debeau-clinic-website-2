@@ -6,7 +6,7 @@ import FloatingLine from "@/components/FloatingLine";
 import ServicePageLayout from "@/components/ServicePageLayout";
 
 export const metadata: Metadata = {
-  title: "Skin Booster — บำรุงผิวระดับลึก Skinvive / Rejuran / Plinest | DE BEAU CLINIC",
+  title: "Skin Booster — บำรุงผิวระดับลึก Skinvive / Rejuran / Plinest",
   description:
     "งานผิว (Skin Booster) ที่เดอโบคลินิก ด้วย Skinvive, Rejuran, Plinest และ Set ผิวอินฟลู เผยผิวฉ่ำน้ำ กลาสสกิน ชุ่มชื้นยาวนาน ดูแลโดยหมอโบ",
 };

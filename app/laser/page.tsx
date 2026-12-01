@@ -8,7 +8,7 @@ import FloatingLine from "@/components/FloatingLine";
 
 // Metadata ตรงกับเว็บเดิม debeauclinic.com/laser/
 export const metadata: Metadata = {
-  title: "ทำ Laser หน้าใส ดูแลปัญหาผิวหน้าที่ เดอโบ คลินิค | DE BEAU CLINIC",
+  title: "ทำ Laser หน้าใส ดูแลปัญหาผิวหน้าที่ เดอโบ คลินิค",
   description:
     "การทำ Laser ถือเป็นอีกหนึ่งทางเลือกสำหรับผู้ที่มีปัญหาผิวต่างๆ ที่ได้รับความนิยมต่อเนื่อง เพราะช่วยแก้ปัญหาทั้งเรื่องริ้วรอยแห่งวัย ฝ้า กระแดด และรอยแผลจากสิว ด้วยประสบการณ์มากกว่า 10 ปี ที่เดอโบคลินิก",
 };

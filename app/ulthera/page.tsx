@@ -7,7 +7,7 @@ import ServicePageLayout from "@/components/ServicePageLayout";
 
 // Metadata จากเว็บเดิม debeauclinic.com/ulthera/
 export const metadata: Metadata = {
-  title: "ULTHERA ยกกระชับหน้าโดยไม่ต้องผ่าตัด | DE BEAU CLINIC",
+  title: "ULTHERA ยกกระชับหน้าโดยไม่ต้องผ่าตัด",
   description:
     "หลายคนอาจจะเคยได้ยินคำว่า Ulthera ยกกระชับ แต่อาจจะยังไม่ทราบว่ามันคืออะไร? หรือสงสัยว่าเหมาะกับตัวเองหรือไม่ หมอโบ เดอโบคลินิก ให้คำตอบทั้งหมด",
 };

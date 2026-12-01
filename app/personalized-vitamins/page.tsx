@@ -6,7 +6,7 @@ import FloatingLine from "@/components/FloatingLine";
 import ServicePageLayout from "@/components/ServicePageLayout";
 
 export const metadata: Metadata = {
-  title: "Personalized Vitamins — วิตามินเฉพาะบุคคล วิเคราะห์โดยแพทย์ | DE BEAU CLINIC",
+  title: "Personalized Vitamins — วิตามินเฉพาะบุคคล วิเคราะห์โดยแพทย์",
   description:
     "Personalized Vitamins ที่เดอโบคลินิก จัดสูตรวิตามินและอาหารเสริมเฉพาะบุคคล จากผลตรวจวิเคราะห์ร่างกาย โดยแพทย์ผู้เชี่ยวชาญ",
 };

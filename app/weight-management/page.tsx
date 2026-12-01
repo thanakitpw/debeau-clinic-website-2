@@ -6,7 +6,7 @@ import FloatingLine from "@/components/FloatingLine";
 import ServicePageLayout from "@/components/ServicePageLayout";
 
 export const metadata: Metadata = {
-  title: "Weight Management — ควบคุมน้ำหนักเฉพาะบุคคล โดยแพทย์ | DE BEAU CLINIC",
+  title: "Weight Management — ควบคุมน้ำหนักเฉพาะบุคคล โดยแพทย์",
   description:
     "โปรแกรม Weight Management ที่เดอโบคลินิก ลดน้ำหนักและกระชับสัดส่วนเฉพาะบุคคล วางแผนโดยแพทย์ ปลอดภัย เห็นผลจริง ไม่โยโย่",
 };

@@ -7,7 +7,7 @@ import ServicePageLayout from "@/components/ServicePageLayout";
 
 // Metadata ตรงตามเว็บเดิม debeauclinic.com/filler/under-eye-filler/
 export const metadata: Metadata = {
-  title: "คืนความอ่อนเยาว์ให้ใบหน้าด้วยฟิลเลอร์ใต้ตา | DE BEAU CLINIC",
+  title: "คืนความอ่อนเยาว์ให้ใบหน้าด้วยฟิลเลอร์ใต้ตา",
   description:
     "ฉีดฟิลเลอร์ใต้ตา ลดริ้วรอย ลดอายุ ลดรอยหมองคล้ำใต้ตา แก้ถุงใต้ตา เบ้าตาลึก ด้วย Hyaluronic Acid แท้จากยุโรป เห็นผลทันที ไม่ต้องผ่าตัด โดยหมอโบ เดอโบคลินิก ประสบการณ์กว่า 16 ปี",
   keywords: [

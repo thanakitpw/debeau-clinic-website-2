@@ -7,7 +7,7 @@ import FloatingLine from "@/components/FloatingLine";
 import ClinicMap from "@/components/ClinicMap";
 
 export const metadata: Metadata = {
-  title: "ติดต่อเรา | DE BEAU CLINIC",
+  title: "ติดต่อเรา",
   description:
     "ติดต่อ De Beau Clinic ผ่าน LINE @debeauclinic หรือโทร ปรึกษาหมอโบฟรี นัดหมายได้เลย",
 };

@@ -21,10 +21,11 @@ export default function About() {
         {/* Left - Image */}
         <ScrollReveal direction="left" className="relative h-[400px] lg:h-auto overflow-hidden">
           <Image
-            src="/images/doctor-portrait.jpg"
-            alt="De Beau Clinic บรรยากาศคลินิก"
+            src="/images/dr-beau-about.jpg"
+            alt="หมอโบ พญ.ปาริฉัตร ตัณชวนิชย์"
             fill
-            className="object-cover img-zoom"
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            className="object-cover object-[50%_12%] img-zoom"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-transparent to-[#4a3a2f]/20 lg:bg-none" />
 

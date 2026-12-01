@@ -99,12 +99,12 @@ const services: {
   },
   {
     id: 10,
-    title: "CELL THERAPY",
-    titleTh: "เซลล์บำบัด",
-    description: "ฟื้นฟูเซลล์ระดับลึก ชะลอวัย เสริมภูมิคุ้มกัน และดูแลสุขภาพองค์รวม",
+    title: "HAIR CEL",
+    titleTh: "ฟื้นฟูรากผมและหนังศีรษะ",
+    description: "ดูแลผมร่วง ผมบาง ตรวจวิเคราะห์เส้นผมเชิงลึก ผสาน 4 เทคโนโลยีในโปรแกรมเดียว",
     icon: <Dna size={20} />,
     href: "/cell-therapy",
-    image: "/images/service-edit-10.jpg",
+    image: "/images/hair-cel-cover.jpg",
   },
   {
     id: 11,

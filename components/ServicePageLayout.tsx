@@ -30,7 +30,13 @@ export interface ServicePageProps {
   title: string;
   titleEn: string;
   heroDesc: string;
+  /** บรรทัดสั้น ๆ ใต้ heroDesc เช่น ราคา ระยะเวลา */
+  heroNotes?: string[];
+  /** ปุ่มโทรใน hero แทนปุ่ม "ดูบริการทั้งหมด" เช่น "097-426-6956" */
+  heroPhone?: string;
   whatIs: string;
+  /** หัวข้อของ section whatIs (ค่าเริ่มต้น: "{title} คืออะไร?") */
+  whatIsTitle?: string;
   features: ServiceFeature[];
   areas?: ServiceArea[];
   /** หัวข้อสำหรับ areas section (ค่าเริ่มต้น: "ฉีดบริเวณไหนได้บ้าง?") */
@@ -67,7 +73,10 @@ export default function ServicePageLayout({
   title,
   titleEn,
   heroDesc,
+  heroNotes,
+  heroPhone,
   whatIs,
+  whatIsTitle,
   features,
   areas,
   areasTitle = "ฉีดบริเวณไหนได้บ้าง?",
@@ -177,6 +186,21 @@ export default function ServicePageLayout({
             {heroDesc}
           </p>
 
+          {heroNotes && heroNotes.length > 0 && (
+            <ul className="mt-6 space-y-2 max-w-2xl">
+              {heroNotes.map((note) => (
+                <li
+                  key={note}
+                  className="flex gap-3 text-[15px] lg:text-base font-light leading-relaxed"
+                  style={{ color: "rgba(255,255,255,0.8)" }}
+                >
+                  <span style={{ color: accentColor }}>•</span>
+                  <span>{note}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+
           <div className="flex flex-wrap gap-4 mt-8">
             <a
               href={LINE_URL}
@@ -187,16 +211,29 @@ export default function ServicePageLayout({
               {ctaText}
               <ArrowRight size={16} />
             </a>
-            <Link
-              href="/#services"
-              className="btn-outline cursor-pointer"
-              style={{
-                borderColor: "rgba(255,255,255,0.3)",
-                color: "#fff",
-              }}
-            >
-              ดูบริการทั้งหมด
-            </Link>
+            {heroPhone ? (
+              <a
+                href={`tel:${heroPhone.replace(/[^0-9+]/g, "")}`}
+                className="btn-outline cursor-pointer"
+                style={{
+                  borderColor: "rgba(255,255,255,0.3)",
+                  color: "#fff",
+                }}
+              >
+                โทรสอบถาม {heroPhone}
+              </a>
+            ) : (
+              <Link
+                href="/#services"
+                className="btn-outline cursor-pointer"
+                style={{
+                  borderColor: "rgba(255,255,255,0.3)",
+                  color: "#fff",
+                }}
+              >
+                ดูบริการทั้งหมด
+              </Link>
+            )}
           </div>
         </div>
       </section>
@@ -226,7 +263,7 @@ export default function ServicePageLayout({
               className="section-heading text-[28px] lg:text-[36px] mt-2 mb-5"
               style={{ color: "#4a3a2f", fontWeight: 400 }}
             >
-              {title} คืออะไร?
+              {whatIsTitle ?? `${title} คืออะไร?`}
             </h2>
             <div
               className="w-10 h-0.5 mb-6"
@@ -338,7 +375,11 @@ export default function ServicePageLayout({
                   </h2>
                   <div className="divider-rose mt-4" />
                 </div>
-                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div
+                  className={`grid sm:grid-cols-2 gap-5 ${
+                    areas.length === 4 ? "max-w-4xl mx-auto" : "lg:grid-cols-3"
+                  }`}
+                >
                   {areas.map((area, i) => (
                     <div
                       key={i}
